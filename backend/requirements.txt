@@ -1,0 +1,9 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+openai-whisper==20231117
+gtts==2.4.0
+pydub==0.25.1
+python-dotenv==1.0.0
+aiofiles==23.2.1
+deep-translator==1.11.4
